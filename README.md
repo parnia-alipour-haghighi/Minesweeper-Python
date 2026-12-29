@@ -2,6 +2,10 @@
 
 A console-based implementation of the classic Minesweeper game, developed as an individual final project for a Python Programming course.
 
+## Gameplay Screenshot
+
+![Minesweeper Gameplay](minesweeper-gameplay.png)
+
 ## Features
 
 - 10×10 game board
